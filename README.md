@@ -55,9 +55,3 @@ security-compliance-frameworks/
 | `nist-csf/gap-analysis.md` | All tactics — framework-level coverage |
 
 ---
-
-## Related Projects
-
-- [security-scripts](https://github.com/Krishna6699/security-scripts) — Python, PowerShell & Bash security tooling
-- [soc-sentinel-home-lab](https://github.com/Krishna6699/soc-sentinel-home-lab) — Microsoft Sentinel SIEM lab
-- [kql-detection-library](https://github.com/Krishna6699/kql-detection-library) — KQL detection rules mapped to MITRE ATT&CK
